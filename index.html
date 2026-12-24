@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ôn tập trọng điểm 19 câu trắc nghiệm Thiết bị IoT: đáp án ngắn, dễ nhầm và tính toán.">
+<title>IoT – Ôn tập trọng điểm</title>
+<style>
+*{box-sizing:border-box} :root{--bg:#f5f7f7;--card:#fff;--ink:#142d31;--muted:#697e80;--line:#dfe7e6;--teal:#0e726a;--deep:#174742;--pale:#e8f5f0;--red:#a12c3d;--amber:#997025;--r:16px} body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;font-size:16px;line-height:1.6;background:var(--bg);color:var(--ink)} button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #26a69a;outline-offset:3px}a{color:inherit} .topbar{background:#113c3b;color:white;border-bottom:1px solid #255453}.topwrap{max-width:1280px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 36px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:500;letter-spacing:.1px;font-size:17px}.brand strong{font-weight:740}.brand-mark{background:#d4efe6;color:#15574f;width:39px;height:39px;display:grid;place-items:center;border-radius:11px}.toplinks{display:flex;align-items:center;gap:18px;font-size:14px;color:#d6e7e4}.toplinks a{text-decoration:none}.toplinks a:hover{text-decoration:underline}.sep{height:20px;border-right:1px solid #53716d}.shell{max-width:1280px;padding:36px 36px 20px;margin:0 auto}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:28px}.kicker{font-size:14px;color:var(--teal);font-weight:650;letter-spacing:.15px}h1{margin:7px 0 5px;font-size:clamp(30px,3.3vw,44px);letter-spacing:-1.6px;line-height:1.15}p{margin:0}.intro p{margin-top:9px;color:var(--muted);font-size:16px}.intro-stat{flex:none;min-width:200px;padding:0 4px 2px;display:flex;flex-direction:column;gap:5px}.intro-stat strong{font-size:32px;font-weight:750;line-height:1.1;letter-spacing:-1px;color:var(--deep)}.intro-stat strong span{font-size:19px;color:#85a19c;letter-spacing:0}.intro-stat>span{font-size:14px;color:var(--muted)}.meter{width:100%;height:6px;background:#dce9e6;border-radius:6px;overflow:hidden}.meter i{height:100%;display:block;width:0;background:#13a083;transition:width .2s}.mode-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:20px}.tab{border:0;background:none;padding:8px 0 11px;font-weight:650;color:var(--muted);position:relative}.tab.active{color:var(--teal)}.tab.active:after{content:"";position:absolute;bottom:-1px;left:0;right:0;background:var(--teal);height:3px;border-radius:3px}.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:25px}.group{display:flex;align-items:center;gap:12px;text-align:left;min-width:0;padding:14px 13px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);transition:background .15s,border .15s,box-shadow .15s}.group:hover{border-color:#98c7bd}.group.active{border:1.5px solid var(--teal);padding:13.5px 12.5px;box-shadow:0 0 0 2px #dceee8;background:#f3fbf7}.groupicon{height:40px;width:40px;flex:none;border-radius:10px;display:grid;place-items:center;color:var(--teal);background:#e8f3f0}.groupicon.short{background:#f7edda;color:#8a6526}.groupicon.trap{background:#fbe9ea;color:#b74953}.groupicon.calc{background:#e8edf8;color:#4e6a9b}.group strong{display:block;font-size:14px;line-height:1.35}.group small{display:block;font-size:13px;color:var(--muted);margin-top:3px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;align-items:start;gap:22px}.workspace,.sidebar{min-width:0}.panel{border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:0 2px 9px rgba(25,62,58,.035);overflow:hidden}.quiz-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:18px 24px;border-bottom:1px solid var(--line)}.qprogress{color:var(--teal);font-weight:700;font-size:14px}.qid{font-size:13px;color:var(--muted);background:#edf3f1;border-radius:5px;padding:3px 8px}.quiz-body{padding:22px 24px 24px}.question{line-height:1.5;font-size:19px;letter-spacing:-.25px;margin:0 0 20px;font-weight:650}.options{display:grid;gap:11px}.option{border:1px solid #dce5e3;border-radius:11px;padding:13px 15px;background:#fff;text-align:left;color:var(--ink);display:flex;align-items:flex-start;gap:12px;line-height:1.5;transition:background .15s,border .15s}.option:hover:not(:disabled){background:#f3faf7;border-color:#75b3a6}.option:disabled{cursor:default;opacity:1}.letter{border:1px solid #cddbd8;background:#f7f9f8;border-radius:8px;min-width:31px;height:31px;display:grid;place-items:center;font-size:14px;font-weight:750;flex:none}.optcontent{flex:1;padding-top:3px;overflow-wrap:anywhere;font-size:16px}.option.correct{background:#e6f6ed;border-color:#55a783}.option.correct .letter{background:#168052;color:white;border-color:#168052}.option.incorrect{background:#fcebed;border-color:#c97c83}.option.incorrect .letter{background:#b64350;color:white;border-color:#b64350}.iconresult{margin-top:4px;font-weight:700;flex:none}.feedback{margin-top:18px;border-radius:11px;padding:15px 17px;background:#eef7f2;border-left:4px solid #278f64;font-size:15px}.feedback.wrong{border-color:#c27b39;background:#fff6e6}.feedback strong{display:block;color:#155a3c;margin-bottom:6px}.feedback.wrong strong{color:#945722}.feedback .tip{margin-top:10px;border-top:1px solid #d8e8de;padding-top:9px;font-weight:650;color:var(--deep)}.feedback .origin{color:var(--muted);font-size:13px;margin-top:8px}.quiz-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 24px;border-top:1px solid var(--line)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:10px 18px;font-weight:650;font-size:14px;border:1px solid #cedbd8;background:white;color:var(--deep);min-height:42px}.btn:hover:not(:disabled){background:#f0f8f5}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn.primary:hover:not(:disabled){background:#075d55}.btn:disabled{opacity:.4;cursor:not-allowed}.side-panel{padding:18px 18px 20px;margin-bottom:15px}.side-title{font-size:15px;font-weight:750;letter-spacing:-.2px;margin:0 0 14px}.summary-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-bottom:16px}.stat{border:1px solid var(--line);border-radius:10px;padding:9px 3px 7px;background:#fbfcfc}.stat b{font-size:21px;line-height:1.1;display:block}.stat span{font-size:12px;color:var(--muted)}.stat .good{color:#17805b}.stat .bad{color:var(--red)}.question-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.qjump{border-radius:8px;border:1px solid var(--line);background:#f8faf9;color:var(--muted);height:38px;font-size:14px;font-weight:650}.qjump:hover{border-color:var(--teal)}.qjump.selected{outline:2px solid var(--teal);outline-offset:1px;color:var(--teal);background:white}.qjump.right{background:#d8f2e4;color:#1b704d;border-color:#b9dfcd}.qjump.wrong{background:#f8dfe3;color:var(--red);border-color:#ecc0c7}.legend{display:flex;gap:12px;font-size:12px;color:var(--muted);margin-top:13px;flex-wrap:wrap}.legend span:before{content:"";width:8px;height:8px;border-radius:3px;display:inline-block;margin-right:4px;background:#dce5e3}.legend .green:before{background:#86c9ad}.legend .red:before{background:#d6979e}.settings{display:grid;gap:11px;font-size:14px;color:var(--muted)}.setting{display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer}.setting input{appearance:none;width:36px;height:21px;border-radius:20px;background:#cfdcda;position:relative;transition:background .2s;flex:none;margin:0;cursor:pointer}.setting input:after{content:"";position:absolute;top:3px;left:3px;background:#fff;width:15px;height:15px;border-radius:50%;transition:transform .2s;box-shadow:0 1px 3px #0002}.setting input:checked{background:var(--teal)}.setting input:checked:after{transform:translateX(15px)}.settings small{font-size:12.5px;color:var(--muted)}.reset{width:100%;margin-top:5px}.note-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}.note-head h2{font-size:19px;margin:0}.search{border:1px solid var(--line);border-radius:9px;padding:8px 12px;width:200px;font-size:14px;max-width:45%}.note-info{padding:14px 22px;color:var(--muted);font-size:14px;background:#fafcfb}.note-list{padding:0 22px}.note-row{border-bottom:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:65px 1fr;gap:13px}.note-row:last-child{border:0}.note-label{font-size:13px;color:var(--muted);line-height:1.4}.note-label b{font-size:17px;display:block;color:var(--ink)}.note-answer{font-size:15px;font-weight:700;color:var(--teal);overflow-wrap:anywhere}.note-explain{font-size:14px;color:var(--muted);margin-top:3px}.note-question{font-size:14px;color:var(--ink);line-height:1.45;margin-bottom:6px}.note-row details{margin-top:8px;font-size:14px;color:var(--teal)}.note-row summary{cursor:pointer;font-weight:600}.note-row details p{color:var(--muted);margin:7px 0}.empty{padding:32px 20px;text-align:center;color:var(--muted)}.result{padding:35px 26px;text-align:center}.result h2{font-size:27px;margin:0 0 5px}.score{color:var(--teal);font-size:54px;font-weight:800;line-height:1.3;letter-spacing:-2px}.result p{color:var(--muted);margin:3px 0 22px}.result .actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.hint{font-size:14px;color:var(--muted);line-height:1.55}.hint strong{color:var(--ink)}footer{display:flex;justify-content:space-between;gap:12px;padding:25px 0 0;font-size:12px;color:#788e8c}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:1000px){.shell{padding:28px 24px 20px}.topwrap{padding:13px 24px}.layout{grid-template-columns:minmax(0,1fr) 245px;gap:15px}.groups{gap:9px}.group{gap:8px;padding:12px 9px}.group.active{padding:11.5px 8.5px}.groupicon{height:35px;width:35px}.group strong{font-size:13px}}@media(max-width:750px){.topwrap{padding:12px 16px}.toplinks .subject,.sep{display:none}.toplinks{font-size:12px}.brand{font-size:14px;gap:7px}.brand-mark{width:32px;height:32px}.shell{padding:24px 15px 18px}.intro{align-items:center;gap:12px;margin-bottom:20px}.intro h1{font-size:29px;letter-spacing:-1px}.intro p{font-size:14px}.intro-stat{min-width:100px;width:100px}.intro-stat strong{font-size:25px}.intro-stat>span{font-size:11px;line-height:1.2}.kicker{font-size:12px}.groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:17px}.group{padding:13px 10px}.group.active{padding:12.5px 9.5px}.group strong{font-size:14px}.layout{display:flex;flex-direction:column;gap:15px}.workspace,.sidebar{width:100%}.quiz-head,.quiz-foot{padding:14px 15px}.quiz-body{padding:17px 15px}.question{font-size:17px}.option{padding:12px;gap:10px}.optcontent{font-size:15px}.note-head{padding:15px}.note-info{padding:12px 15px}.note-list{padding:0 15px}.note-row{grid-template-columns:50px 1fr;gap:9px}.note-head h2{font-size:17px}.question-grid{grid-template-columns:repeat(8,1fr)}footer{flex-direction:column;gap:2px}.sidebar .side-panel{margin-bottom:12px}.btn{padding:9px 12px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topwrap"><a class="brand" href="./"><span class="brand-mark"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></svg></span><span>IoT <strong>Ôn trọng điểm</strong></span></a><div class="toplinks"><a href="https://tranhuy1710.github.io/on_iot/" target="_blank" rel="noopener">Bộ đề 200 câu</a><span class="sep"></span><span class="subject">Thiết bị IoT</span></div></div></header>
+<main class="shell">
+<section class="intro"><div><span class="kicker">Ngân hàng đề · ĐH Nha Trang</span><h1>Ôn tập trọng điểm</h1><p>Ôn đúng những câu dễ mất điểm. Nhớ nội dung đáp án, không chỉ chữ cái.</p></div><div class="intro-stat"><strong id="mastered">0<span>/19</span></strong><span>câu đã trả lời đúng</span><div class="meter"><i id="masterbar"></i></div></div></section>
+<nav class="mode-tabs" aria-label="Chế độ học"><button id="tabQuiz" class="tab active" aria-selected="true">Luyện tập</button><button id="tabNotes" class="tab" aria-selected="false">Ghi chú nhanh</button></nav>
+<div id="groups" class="groups" aria-label="Nhóm câu hỏi"></div>
+<div id="mainArea" class="layout">
+<section class="workspace" id="mainContent" aria-live="polite"></section>
+<aside class="sidebar" id="sideContent"></aside>
+</div>
+<footer><span>Đáp án theo PDF gốc · Giải thích đã rút gọn để dễ nhớ.</span><span>IoT · 19 câu trọng điểm</span></footer>
+</main>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<script>
+const QUESTIONS = [
+  {
+    "id": 1,
+    "question": "Khi thiết kế mạch đọc tín hiệu từ một cảm biến trả về điện áp tuyến tính (0V − 3.3V) trên vi điều khiển ESP32 đồng thời truyền dữ liệu liên tục về máy chủ qua kết nối Wi-Fi, việc lựa chọn chân GPIO nào dưới đây sẽ giúp hệ thống hoạt động ổn định nhất?",
+    "options": [
+      "Sử dụng chân GPIO25 vì chân này thuộc bộ chuyển đổi ADC2, tích hợp sẵn bộ khuếch đại thuật toán giúp chống nhiễu khi phát sóng Wi-Fi.",
+      "Sử dụng chân GPIO04 vì chân này hỗ trợ đồng thời cả hai kênh ADC1 và ADC2, tự động chuyển mạch khi khối Wi-Fi bị quá tải dữ liệu.",
+      "Sử dụng chân GPIO34 vì chân này thuộc bộ chuyển đổi ADC1, hoạt động hoàn toàn độc lập với khối điều khiển radio Wi-Fi.",
+      "Sử dụng chân GPIO12 vì chân này là chân chuyên dụng cho tín hiệu tương tự tốc độ cao và được ưu tiên ngắt phần cứng cao hơn bộ thu phát Wi-Fi."
+    ],
+    "answer": 2,
+    "explanation": "GPIO34 thuộc ADC1. Trên ESP32 cổ điển, ADC2 dùng chung tài nguyên với Wi-Fi, vì vậy ADC1 là lựa chọn ổn định hơn.",
+    "tip": "ADC1 → GPIO34. ADC2 dễ xung đột Wi-Fi.",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Một sinh viên lắp ráp mạch nút nhấn kết nối vào chân GPIO00 của ESP32 (mắc nút nhấn kéo thẳng chân GPIO00 xuống GND khi nhấn). Khi sinh viên vừa giữ chặt nút nhấn này vừa cấp nguồn cho hệ thống, hiện tượng gì sẽ xảy ra?",
+    "options": [
+      "Vi điều khiển bị treo cứng do hiện tượng ngắn mạch giữa nguồn 3.3V nội bộ và đường mass thông qua lá đồng của nút nhấn cơ khí.",
+      "Vi điều khiển tự động xóa trắng toàn bộ dữ liệu cấu hình mạng Wi-Fi đã lưu trong vùng nhớ EEPROM và khôi phục về cài đặt gốc của nhà sản xuất.",
+      "Vi điều khiển vẫn khởi động bình thường nhưng tự động vô hiệu hóa toàn bộ các ngắt ngoài trên tất cả các chân GPIO khác để tránh nhiễu dội phím.",
+      "Vi điều khiển không chạy chương trình chính trong bộ nhớ Flash mà chuyển sang chế độ chờ nạp firmware mới qua giao tiếp UART (Bootloader mode)."
+    ],
+    "answer": 3,
+    "explanation": "GPIO0 là chân chọn chế độ khởi động. Giữ nó ở mức LOW khi cấp nguồn đưa ESP32 vào chế độ chờ nạp firmware.",
+    "tip": "GPIO0 = LOW lúc khởi động → Bootloader.",
+    "groups": [
+      "short"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Một hệ thống IoT sử dụng Arduino Uno (ADC 10-bit, điện áp tham chiếu mặc định Vref = 5V) để đọc cảm biến nhiệt độ analog LM35 (độ nhạy 10mV/°C). Nếu hàm analogRead() trả về giá trị số nguyên là 61, nhiệt độ môi trường tương ứng xấp xỉ bằng bao nhiêu?",
+    "options": [
+      "61.0°C",
+      "29.8°C",
+      "12.2°C",
+      "33.0°C"
+    ],
+    "answer": 1,
+    "explanation": "ADC 10 bit cho 1024 mức; theo công thức đề: V = 61 × 5 / 1023 ≈ 0,298 V. LM35 có 0,01 V/°C nên T ≈ 29,8°C.",
+    "tip": "61 × 5 / 1023 / 0,01 ≈ 29,8°C.",
+    "groups": [
+      "short",
+      "trap",
+      "calc"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Một kỹ sư thiết kế nút nhấn kết nối vào chân GPIO của vi điều khiển với cấu hình pinMode(BUTTON_PIN, INPUT_PULLUP). Để khi nhấn nút, vi điều khiển phát hiện được sự thay đổi trạng thái hợp lệ, nút nhấn bên ngoài phải được đấu nối như thế nào?",
+    "options": [
+      "Một chân của nút nhấn nối vào chân GPIO, chân còn lại của nút nhấn nối thẳng lên nguồn dương (VCC 3.3V hoặc 5V) của mạch.",
+      "Một chân của nút nhấn nối vào chân GPIO, chân còn lại của nút nhấn nối thẳng xuống đường mass (GND) của mạch.",
+      "Mắc nút nhấn nối tiếp giữa nguồn dương VCC và chân GND, đồng thời trích điểm giữa nối vào chân GPIO thông qua tụ phân cực.",
+      "Một chân của nút nhấn nối vào chân GPIO, chân còn lại nối vào một chân GPIO khác đang xuất mức logic cao liên tục."
+    ],
+    "answer": 1,
+    "explanation": "INPUT_PULLUP kéo GPIO lên HIGH khi thả nút. Nối nút xuống GND để khi nhấn, GPIO chuyển xuống LOW.",
+    "tip": "Thả = HIGH; nhấn = LOW (GND).",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Khi lập trình điều chế độ rộng xung (PWM) bằng bộ ngoại vi LEDC trên ESP32, mối quan hệ giữa tần số xung PWM ( fPWM ) và độ phân giải độ rộng xung (Resolution - số bit) tuân theo quy luật kỹ thuật nào?",
+    "options": [
+      "Tần số xung PWM và độ phân giải tỉ lệ thuận với nhau; muốn đạt độ phân giải 16-bit thì bắt buộc phải đẩy tần số lên mức tối thiểu 1MHz.",
+      "Tần số xung PWM càng cao thì độ phân giải tối đa có thể thiết lập càng giảm xuống do giới hạn của tần số xung nhịp nguồn cấp cho bộ đếm.",
+      "Độ phân giải luôn cố định ở mức 8-bit bất chấp tần số PWM thay đổi, vì thanh ghi trên ESP32 chỉ có kích thước 1 byte.",
+      "Khi tăng độ phân giải thêm 1 bit, tần số xung PWM sẽ tự động tăng gấp đôi để đảm bảo thời gian hoàn thành chu kỳ."
+    ],
+    "answer": 1,
+    "explanation": "Tần số PWM tăng thì số mức đếm khả dụng mỗi chu kỳ giảm, do xung nhịp nguồn có giới hạn.",
+    "tip": "Tần số tăng → độ phân giải tối đa giảm.",
+    "groups": [
+      "trap"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Cảm biến siêu âm HC-SR04 đo thời gian dội âm. Với tốc độ âm thanh 0.0343 cm/µs, nếu hàm pulseIn() đo được độ rộng xung ở mức cao là 2000 µs, khoảng cách từ cảm biến đến vật cản là bao nhiêu?",
+    "options": [
+      "68.6 cm",
+      "17.15 cm",
+      "137.2 cm",
+      "34.3 cm"
+    ],
+    "answer": 3,
+    "explanation": "Xung Echo đo cả thời gian âm thanh đi và về, nên khoảng cách là tốc độ × thời gian chia 2.",
+    "tip": "0,0343 × 2000 / 2 = 34,3 cm.",
+    "groups": [
+      "short",
+      "trap",
+      "calc"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Một cảm biến áp suất công nghiệp xuất tín hiệu dòng điện 4–20mA tương ứng với dải áp suất 0–10 Bar. Để đọc bằng bộ ADC (0V − 3.3V), người ta mắc điện trở R = 150 Ω nối tiếp. Nếu áp suất đang là 5 Bar, điện áp đo được tại chân ADC là bao nhiêu?",
+    "options": [
+      "1.2V",
+      "1.65V",
+      "2.25V",
+      "1.8V"
+    ],
+    "answer": 3,
+    "explanation": "5 bar là giữa dải đo nên dòng là 4 + (20 − 4) × 5/10 = 12 mA. V = I × R = 0,012 × 150.",
+    "tip": "12 mA × 150 Ω = 1,8 V.",
+    "groups": [
+      "short",
+      "trap",
+      "calc"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "ESP32 giao tiếp đồng thời với 3 thiết bị ngoại vi chuẩn SPI (kết nối Independent Slave). Tổng số chân GPIO tối thiểu cần sử dụng là bao nhiêu?",
+    "options": [
+      "6 chân (gồm 3 chân dùng chung SCK, MOSI, MISO và 3 chân CS/SS riêng biệt cho từng thiết bị).",
+      "12 chân (mỗi thiết bị dùng riêng bộ 4 chân).",
+      "4 chân (3 thiết bị dùng chung toàn bộ 4 chân phân biệt bằng địa chỉ phần mềm).",
+      "5 chân (2 chân MOSI, MISO dùng chung và 3 chân SCK riêng)."
+    ],
+    "answer": 0,
+    "explanation": "Ba đường SCK, MOSI, MISO dùng chung. Mỗi thiết bị SPI cần một chân CS riêng.",
+    "tip": "3 chân chung + 3 CS = 6 chân.",
+    "groups": [
+      "trap",
+      "calc"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Một khung truyền UART ở chế độ 8N1 (8 data, No parity, 1 stop) tốc độ 9600 bps. Thời gian tối thiểu để truyền xong 1 byte dữ liệu là bao nhiêu?",
+    "options": [
+      "Khoảng 0.83 ms (chỉ gửi 8 bit dữ liệu không kèm điều khiển).",
+      "Khoảng 1.04 ms (phải đóng gói 1 Start bit và 1 Stop bit, tổng cộng 10 bit trên khung truyền).",
+      "Khoảng 9.60 ms (mỗi bit lặp 10 lần chống nhiễu).",
+      "Khoảng 0.104 ms (truyền song song 8 bit ghép kênh)."
+    ],
+    "answer": 1,
+    "explanation": "UART 8N1 gồm 1 start + 8 data + 1 stop = 10 bit. Thời gian là 10/9600 giây.",
+    "tip": "10/9600 × 1000 ≈ 1,04 ms.",
+    "groups": [
+      "trap",
+      "calc"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Trong kiến trúc truyền thông của giao thức MQTT (Message Queuing Telemetry Transport), thành phần trung gian chịu trách nhiệm nhận toàn bộ các bản tin từ các thiết bị gửi (Publishers), phân loại theo chủ đề (Topic) và chuyển tiếp bản tin đó đến đúng các thiết bị đã đăng ký nhận (Subscribers) được gọi là gì?",
+    "options": [
+      "MQTT Router (Thiết bị định tuyến gói tin vật lý hoạt động ở tầng mạng OSI Layer 3).",
+      "MQTT Master Node (Vi điều khiển chủ nắm giữ đường xung nhịp đồng bộ của toàn mạng).",
+      "MQTT Broker (Máy chủ điều phối trung gian, ví dụ như Mosquitto, EMQX hoặc HiveMQ).",
+      "MQTT Gateway (Bộ chuyển đổi giao thức phần cứng nằm tại biên mạng cảm biến)."
+    ],
+    "answer": 2,
+    "explanation": "Broker tiếp nhận bản tin từ Publisher và phân phối theo Topic đến Subscriber.",
+    "tip": "Publisher → Broker → Subscriber.",
+    "groups": [
+      "short"
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Giả sử một ứng dụng thực hiện lệnh Subscribe với biểu thức: building/+/floor1/temperature. Bản tin gửi vào Topic nào dưới đây sẽ được chuyển tiếp tới ứng dụng này?",
+    "options": [
+      "building/zoneA/subzone1/floor1/temperature",
+      "building/zoneA/floor1/temperature",
+      "building/floor1/temperature",
+      "building/zoneA/floor1/temperature/sensor1"
+    ],
+    "answer": 1,
+    "explanation": "Dấu + khớp đúng một cấp chủ đề. Chỉ zoneA lấp đúng vị trí +; không được thiếu hoặc thêm cấp khác.",
+    "tip": "building/zoneA/floor1/temperature",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Publisher gửi bản tin QoS 2 lên Broker. Nhưng Subscriber lại đăng ký nhận Topic này với mức QoS tối đa là 0. Khi Broker chuyển tiếp bản tin tới Subscriber, bản tin truyền đi ở mức QoS nào?",
+    "options": [
+      "Truyền ở QoS 2, vì QoS của Publisher có quyền ưu tiên tuyệt đối.",
+      "Truyền ở QoS 1, Broker lấy trung bình cộng để cân bằng mạng.",
+      "Bị hủy bỏ do bất đồng bộ cấu hình giữa hai đầu cuối.",
+      "Truyền ở QoS 0, vì mức QoS thực tế từ Broker đến Subscriber bị giới hạn bởi mức thấp hơn giữa QoS Publish và QoS Subscribe (Quy tắc hạ cấp QoS)."
+    ],
+    "answer": 3,
+    "explanation": "QoS thực tế khi chuyển đến Subscriber là mức thấp hơn giữa QoS của bản tin và QoS tối đa đăng ký nhận.",
+    "tip": "min(2, 0) = QoS 0.",
+    "groups": [
+      "trap"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Giao thức MQTT hoạt động trên nền giao thức tầng Giao vận nào, và hai cổng mạng (Port) mặc định cho kết nối không mã hóa và mã hóa (TLS) lần lượt là gì?",
+    "options": [
+      "Nền UDP; cổng 80 cho không mã hóa và 443 cho bảo mật.",
+      "Nền ICMP; cổng 5683 cho nội bộ và 5684 cho đám mây.",
+      "Nền TCP; cổng 1883 cho kết nối không mã hóa và 8883 cho bảo mật (MQTT over TLS).",
+      "Nền Vật lý; dùng cổng COM1 và COM2."
+    ],
+    "answer": 2,
+    "explanation": "MQTT thông thường chạy trên TCP. Cổng thường dùng không mã hóa là 1883; MQTT qua TLS là 8883.",
+    "tip": "TCP: 1883 thường, 8883 TLS.",
+    "groups": [
+      "trap"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Trong kiến trúc RESTful API sử dụng giao thức HTTP để giao tiếp giữa thiết bị IoT và máy chủ Cloud, việc sử dụng các phương thức (HTTP Methods) chuẩn như GET, POST, PUT và DELETE tương ứng với các mục đích thao tác tài nguyên nào sau đây?",
+    "options": [
+      "GET dùng để gửi dữ liệu; POST dùng để xóa DB; PUT dùng để ngắt kết nối; DELETE dùng để đọc trạng thái nút nhấn.",
+      "GET dùng để truy vấn/lấy dữ liệu về; POST dùng để tạo mới bản ghi (hoặc gửi dữ liệu mới); PUT dùng để cập nhật/ghi đè tài nguyên; DELETE dùng để xóa tài nguyên.",
+      "Cả 4 phương thức đều có chức năng giống hệt nhau và bắt buộc đính kèm chuỗi JSON trên thanh địa chỉ URL.",
+      "GET và PUT chỉ được dùng bởi Server để ra lệnh, DELETE dùng cho vi điều khiển gửi nhiệt độ."
+    ],
+    "answer": 1,
+    "explanation": "GET đọc tài nguyên; POST thường tạo mới; PUT đặt hoặc thay thế tài nguyên; DELETE xóa tài nguyên.",
+    "tip": "GET đọc • POST tạo • PUT cập nhật • DELETE xóa.",
+    "groups": [
+      "trap"
+    ]
+  },
+  {
+    "id": 103,
+    "question": "Trong mạng Zigbee (IEEE 802.15.4), thành phần nào bắt buộc phải có duy nhất một thiết bị trong toàn bộ mạng, đóng vai trò khởi tạo mạng, cấp phát địa chỉ mạng (Network Address) và quản lý khóa bảo mật?",
+    "options": [
+      "Bộ định tuyến mạng (Zigbee Router).",
+      "Thiết bị đầu cuối (Zigbee End Device - ZED).",
+      "Bộ khuếch đại sóng (Zigbee Repeater).",
+      "Bộ điều phối mạng (Zigbee Coordinator)."
+    ],
+    "answer": 3,
+    "explanation": "Zigbee Coordinator khởi tạo mạng. Router chủ yếu chuyển tiếp dữ liệu, còn End Device là thiết bị đầu cuối.",
+    "tip": "Coordinator = điều phối, khởi tạo mạng.",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Phương thức tham gia mạng (Activation/Join) phổ biến nhất và an toàn nhất trong LoRaWAN, trong đó thiết bị và mạng tự động thỏa thuận sinh ra khóa phiên (Session Keys) mới sau mỗi lần khởi động được gọi là gì?",
+    "options": [
+      "ABP (Activation By Personalization).",
+      "OTAA (Over-The-Air Activation).",
+      "WPS (Wi-Fi Protected Setup).",
+      "BLE Pairing."
+    ],
+    "answer": 1,
+    "explanation": "OTAA cho phép thiết bị tham gia mạng qua quá trình Join và thiết lập khóa phiên. ABP sử dụng thông số phiên được cấu hình trước.",
+    "tip": "OTAA = Over-The-Air Activation.",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 131,
+    "question": "Để tránh phân mảnh bộ nhớ, hàm snprintf() thường được sử dụng. Cú pháp nào sau đây là đúng để chèn một biến số thực float temp = 25.4; và số nguyên int hum = 60; vào mảng ký tự char payload[100];?",
+    "options": [
+      "snprintf(payload, \"{\"temp\":%f, \"hum\":%d}\", temp, hum);",
+      "snprintf(payload, sizeof(payload), \"{\\\"temp\\\":%.1f, \\\"hum\\\":%d}\", temp, hum);",
+      "snprintf(payload, 100, \"{\\\"temp\\\": %s, \\\"hum\\\": %s}\", String(temp), String(hum));",
+      "snprintf(payload, sizeof(payload), \"JSON_FORMAT: temp = %.1f, hum = %d\", temp, hum);"
+    ],
+    "answer": 1,
+    "explanation": "Theo đáp án PDF, chọn chuỗi định dạng JSON có kích thước đệm sizeof(payload), %.1f cho số thực và %d cho số nguyên. Phương án D gốc tạo văn bản hợp lệ nhưng không phải JSON.",
+    "tip": "Kết quả: {\"temp\":25.4, \"hum\":60}.",
+    "groups": [
+      "short",
+      "trap"
+    ]
+  },
+  {
+    "id": 138,
+    "question": "Khai báo Header nào chỉ định vi điều khiển đang gửi dữ liệu dưới định dạng Biểu mẫu Web tiêu chuẩn (giống thao tác nhấn nút Submit trên trình duyệt HTML)?",
+    "options": [
+      "Content-Type: multipart/form-data (dùng riêng để tải file nhị phân đính kèm).",
+      "Content-Type: application/x-www-form-urlencoded (dữ liệu dạng key1=value1&key2=value2).",
+      "Content-Type: application/json (dùng cho dữ liệu cấu trúc đối tượng).",
+      "Content-Type: text/xml (dùng riêng cho giao thức SOAP)."
+    ],
+    "answer": 1,
+    "explanation": "Form HTML thông thường sử dụng application/x-www-form-urlencoded. multipart/form-data thường dùng khi gửi tệp; application/json dùng cho JSON.",
+    "tip": "Form mặc định = application/x-www-form-urlencoded.",
+    "groups": [
+      "trap"
+    ]
+  },
+  {
+    "id": 176,
+    "question": "Khi tích hợp nền tảng đám mây vào các hệ thống quản lý doanh nghiệp, Blynk IoT cung cấp HTTP RESTful API để giao tiếp với thiết bị từ bên ngoài. Để một phần mềm bên thứ ba (như một tập lệnh Python trên máy tính) có thể gửi lệnh bật bóng đèn qua Chân ảo V1, cú pháp đường dẫn (URL) nào dưới đây phản ánh đúng cấu trúc API của Blynk?",
+    "options": [
+      "Gọi phương thức HTTP POST tới địa chỉ IP cục bộ của vi điều khiển thông qua cổng 8080 với phần thân gói tin chứa mã nhị phân V1=1.",
+      "Gọi phương thức giao thức truyền tệp tin (FTP) để ghi đè tệp config.txt trực tiếp vào cơ sở dữ liệu lưu trữ đám mây.",
+      "Gọi phương thức HTTP GET tới địa chỉ URL: https://{server_address}/external/api/update?token={token}&V1=1",
+      "Gọi lệnh truy vấn cơ sở dữ liệu SQL trực tiếp (UPDATE devices SET V1=1) thông qua cổng mạng 3306 của máy chủ Blynk."
+    ],
+    "answer": 2,
+    "explanation": "Blynk External API hỗ trợ cập nhật Datastream qua HTTP GET kèm token và tham số Virtual Pin. URL bị cắt trong PDF đã được bổ sung theo website.",
+    "tip": "/external/api/update?token={token}&V1=1",
+    "groups": [
+      "short"
+    ]
+  }
+];
+
+</script><script>
+const $ = id => document.getElementById(id);
+const alphabet = ['A','B','C','D'];
+const icons = {
+  all:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  short:'<path d="M4 6h16M4 12h11M4 18h6"/>',
+  trap:'<path d="M12 3 2 20h20L12 3Z"/><path d="M12 9v5m0 3h.01"/>',
+  calc:'<rect x="5" y="2.8" width="14" height="18.5" rx="2"/><path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2"/>',
+  wrong:'<path d="m18 6-12 12M6 6l12 12"/>'
+};
+const groupDefs=[
+  {id:'all',name:'Tất cả trọng điểm',count:QUESTIONS.length},
+  {id:'short',name:'Đáp án ngắn & ngoại lệ',count:12},
+  {id:'trap',name:'Đáp án dễ nhầm',count:16},
+  {id:'calc',name:'Câu tính toán',count:5}
+];
+const svg=(name)=>'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[name]+'</svg>';
+function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const read=(k,fallback)=>{try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}};
+const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let prefs=read('iot-focus-prefs-v1',{mixQ:false,mixA:false});
+let history=read('iot-focus-progress-v1',{});
+let state={group:'all',mode:'quiz',deck:[],index:0,answers:{},completed:false,filter:'',review:false,mixA:false};
+let retryIds=[];
+function shuffled(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function groupQuestions(group){return QUESTIONS.filter(q=>group==='all'||q.groups.includes(group))}
+function start(group=state.group, ids=null){state.group=group;state.review=!!ids;state.mixA=!!prefs.mixA;retryIds=ids||[];let source=ids?QUESTIONS.filter(q=>ids.includes(q.id)):groupQuestions(group);if(prefs.mixQ)source=shuffled(source);state.deck=source.map(q=>({q,order:state.mixA?shuffled([0,1,2,3]):[0,1,2,3]}));state.index=0;state.answers={};state.completed=false;state.filter='';render();}
+function setMode(mode){state.mode=mode;state.filter='';render();}
+function totals(){let v=Object.values(state.answers);return {done:v.length,right:v.filter(x=>x.correct).length,wrong:v.filter(x=>!x.correct).length}}
+function groupTitle(){return state.review?'Luyện lại câu sai':groupDefs.find(g=>g.id===state.group).name}
+function renderGroups(){$('groups').innerHTML=groupDefs.map(g=>'<button class="group '+(state.group===g.id&&!state.review?'active':'')+'" data-group="'+g.id+'" aria-pressed="'+(state.group===g.id&&!state.review)+'"><span class="groupicon '+g.id+'">'+svg(g.id)+'</span><span><strong>'+g.name+'</strong><small>'+g.count+' câu</small></span></button>').join('');document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>start(b.dataset.group))}
+function master(){const mastered=QUESTIONS.filter(q=>history[q.id]?.correct).length;$('mastered').innerHTML=mastered+'<span>/'+QUESTIONS.length+'</span>';$('masterbar').style.width=mastered/QUESTIONS.length*100+'%'}
+function render(){master();renderGroups();$('tabQuiz').classList.toggle('active',state.mode==='quiz');$('tabNotes').classList.toggle('active',state.mode==='notes');$('tabQuiz').setAttribute('aria-selected',state.mode==='quiz');$('tabNotes').setAttribute('aria-selected',state.mode==='notes');if(state.mode==='notes'){renderNotes()}else{renderQuiz()}renderSidebar()}
+function answer(option){let current=state.deck[state.index];if(!current||state.answers[current.q.id])return;let value=current.order[option],correct=value===current.q.answer;state.answers[current.q.id]={picked:option,correct};history[current.q.id]={correct,attempts:(history[current.q.id]?.attempts||0)+1};write('iot-focus-progress-v1',history);$('live').textContent=correct?'Trả lời đúng':'Trả lời sai';render();if(window.innerWidth<751){const feedback=document.querySelector('.feedback');if(feedback&&feedback.getBoundingClientRect().top>window.innerHeight-100)feedback.scrollIntoView({behavior:'smooth',block:'nearest'})}}
+function goto(i){state.index=Math.max(0,Math.min(state.deck.length-1,i));state.completed=false;render();if(window.innerWidth<751)document.getElementById('mainContent').scrollIntoView({behavior:'smooth',block:'start'})}
+function next(){let {done}=totals();if(state.index<state.deck.length-1){goto(state.index+1)}else if(done===state.deck.length){state.completed=true;render()}else{let missing=state.deck.findIndex(x=>!state.answers[x.q.id]);goto(missing)}}
+function renderQuiz(){const box=$('mainContent'),total=state.deck.length,t=totals();
+if(state.completed){box.innerHTML='<div class="panel result"><h2>Hoàn thành lượt ôn!</h2><div class="score">'+t.right+'/'+total+'</div><p>Đúng '+Math.round(t.right/total*100)+'% · '+t.wrong+' câu cần ôn lại</p><div class="actions"><button class="btn primary" id="again">Luyện lại nhóm này</button>'+(t.wrong?'<button class="btn" id="retry">Chỉ luyện câu sai</button>':'')+'<button class="btn" id="reviewNotes">Xem ghi chú</button></div></div>';$('again').onclick=()=>start(state.group,state.review?retryIds:null);$('reviewNotes').onclick=()=>setMode('notes');if($('retry'))$('retry').onclick=()=>start(state.group,state.deck.filter(x=>!state.answers[x.q.id].correct).map(x=>x.q.id));return}
+const {q,order}=state.deck[state.index];const selected=state.answers[q.id],shownCorrect=order.indexOf(q.answer);
+const buttons=order.map((value,i)=>{let correct=selected&&value===q.answer,wrong=selected&&selected.picked===i&&!selected.correct;return '<button class="option '+(correct?'correct':wrong?'incorrect':'')+'" data-choice="'+i+'" '+(selected?'disabled':'')+'><span class="letter">'+alphabet[i]+'</span><span class="optcontent">'+safe(q.options[value])+'</span>'+(correct?'<span class="iconresult">✓</span>':wrong?'<span class="iconresult">×</span>':'')+'</button>'}).join('');
+const feedback=selected?'<div class="feedback '+(!selected.correct?'wrong':'')+'"><strong>'+(selected.correct?'Chính xác!':'Chưa đúng.')+' Đáp án '+alphabet[shownCorrect]+'</strong><p>'+safe(q.explanation)+'</p><div class="tip">Mẹo nhớ: '+safe(q.tip)+'</div>'+(state.mixA?'<div class="origin">Đáp án theo PDF gốc: '+alphabet[q.answer]+'. Bạn đang trộn thứ tự đáp án.</div>':'')+'</div>':'';
+box.innerHTML='<article class="panel"><div class="quiz-head"><span class="qprogress">'+groupTitle()+' · '+(state.index+1)+'/'+total+'</span><span class="qid">Câu gốc '+q.id+'</span></div><div class="quiz-body"><h2 class="question">'+safe(q.question)+'</h2><div class="options">'+buttons+'</div>'+feedback+'</div><div class="quiz-foot"><button id="prevQ" class="btn" '+(state.index===0?'disabled':'')+'>Câu trước</button><button id="nextQ" class="btn primary">'+(state.index===total-1?(t.done===total?'Xem kết quả':'Câu chưa làm'):'Câu tiếp')+'</button></div></article>';
+document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>answer(Number(b.dataset.choice)));$('prevQ').onclick=()=>goto(state.index-1);$('nextQ').onclick=next;}
+function renderSidebar(){const side=$('sideContent'),t=totals();if(state.mode==='notes'){side.innerHTML='<div class="panel side-panel"><h3 class="side-title">Cách học hiệu quả</h3><p class="hint"><strong>1.</strong> Xem đáp án và từ khóa.<br><br><strong>2.</strong> Chọn “Luyện tập” để kiểm tra lại.<br><br><strong>3.</strong> Trộn đáp án khi đã nhớ nội dung. Chữ cái trên đề trộn có thể khác PDF.</p></div><div class="panel side-panel"><h3 class="side-title">Mẹo chọn đáp án dài</h3><p class="hint">Nhóm ngoại lệ là các câu dễ chọn sai nếu chỉ dựa vào độ dài. Đây là mẹo riêng của bộ đề, không phải quy luật.</p></div>';return}
+let grid=state.deck.map((item,i)=>{let sel=state.answers[item.q.id];return '<button class="qjump '+(i===state.index&&!state.completed?'selected ':'')+(sel?(sel.correct?'right':'wrong'):'')+'" data-jump="'+i+'" aria-label="Câu gốc '+item.q.id+'">'+item.q.id+'</button>'}).join('');
+side.innerHTML='<div class="panel side-panel"><h3 class="side-title">Tiến độ lượt ôn</h3><div class="summary-stats"><div class="stat"><b>'+t.done+'</b><span>Đã làm</span></div><div class="stat"><b class="good">'+t.right+'</b><span>Đúng</span></div><div class="stat"><b class="bad">'+t.wrong+'</b><span>Sai</span></div></div><h3 class="side-title">Số câu gốc</h3><div class="question-grid">'+grid+'</div><div class="legend"><span>Chưa làm</span><span class="green">Đúng</span><span class="red">Sai</span></div></div><div class="panel side-panel"><h3 class="side-title">Cài đặt lượt ôn</h3><div class="settings"><label class="setting">Trộn thứ tự câu<input id="mixQ" type="checkbox" '+(prefs.mixQ?'checked':'')+'></label><label class="setting">Trộn đáp án<input id="mixA" type="checkbox" '+(prefs.mixA?'checked':'')+'></label><small>Thay đổi áp dụng khi bắt đầu lượt mới.</small><button class="btn reset" id="restart">Bắt đầu lượt mới</button>'+(Object.values(history).some(h=>!h.correct)?'<button class="btn reset" id="allWrong">Ôn lại câu sai</button>':'')+'</div></div>';
+document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>goto(Number(b.dataset.jump)));['mixQ','mixA'].forEach(x=>$(x).onchange=e=>{prefs[x]=e.target.checked;write('iot-focus-prefs-v1',prefs)});$('restart').onclick=()=>start(state.group,state.review?retryIds:null);if($('allWrong'))$('allWrong').onclick=()=>start('all',QUESTIONS.filter(q=>history[q.id]&&!history[q.id].correct).map(q=>q.id));}
+function renderNotes(){const box=$('mainContent');box.innerHTML='<div class="panel"><div class="note-head"><h2>Ghi chú · '+groupTitle()+'</h2><input class="search" id="searchNote" placeholder="Tìm số câu, từ khóa..." aria-label="Tìm ghi chú"></div><div class="note-info">Chữ cái đáp án gốc theo PDF. Nhấn “Xem câu hỏi” để xem nội dung và cách giải.</div><div class="note-list" id="noteList"></div></div>';$('searchNote').value=state.filter;$('searchNote').oninput=e=>{state.filter=e.target.value;renderNoteList()};renderNoteList()}
+function renderNoteList(){let term=state.filter.trim().toLowerCase();let rows=(state.review?QUESTIONS.filter(q=>retryIds.includes(q.id)):groupQuestions(state.group)).filter(q=>!term||('câu '+q.id+' '+q.question+' '+q.tip+' '+q.explanation).toLowerCase().includes(term));$('noteList').innerHTML=rows.length?rows.map(q=>'<div class="note-row"><div class="note-label"><b>Câu '+q.id+'</b>Đáp án '+alphabet[q.answer]+'</div><div><div class="note-answer">'+safe(q.tip)+'</div><details><summary>Xem câu hỏi</summary><p class="note-question">'+safe(q.question)+'</p><p><strong>Đáp án: </strong>'+safe(q.options[q.answer])+'</p><p>'+safe(q.explanation)+'</p></details></div></div>').join(''):'<p class="empty">Không tìm thấy câu phù hợp.</p>'}
+$('tabQuiz').onclick=()=>setMode('quiz');$('tabNotes').onclick=()=>setMode('notes');
+document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea,button,a,summary')||state.mode!=='quiz'||state.completed)return;let index=alphabet.indexOf(e.key.toUpperCase());if(index>=0){e.preventDefault();answer(index)}else if(e.key==='ArrowRight'){e.preventDefault();next()}else if(e.key==='ArrowLeft'){e.preventDefault();goto(state.index-1)}});
+start('all');
+
+</script>
+</body>
+</html>
